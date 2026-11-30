@@ -232,7 +232,7 @@ orgs.newOrg('iot.kura', 'eclipse-kura') {
     orgs.newRepo('kura-website') {
       allow_merge_commit: true,
       allow_update_branch: false,
-      default_branch: "master",
+      default_branch: "main",
       homepage: "https://eclipse.dev/kura/",
       description: "Eclipse Kura™ website",
       delete_branch_on_merge: false,
