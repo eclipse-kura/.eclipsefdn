@@ -118,6 +118,14 @@ orgs.newOrg('iot.kura', 'eclipse-kura') {
       ],
     },
   ],
+  actions_policies+: [
+    orgs.newOrgActionsPolicy('release') {
+      include_repo_names: ["~ALL"],
+      include_workflows: [".github/workflows/backport.yml"],
+      allowed_actors: ["@eclipse-kura/iot-kura-committers"],
+      allowed_events: ["pull_request_target"],
+    },
+  ],
   _repositories+:: [
     // ****************************************
     // * Kura-core
