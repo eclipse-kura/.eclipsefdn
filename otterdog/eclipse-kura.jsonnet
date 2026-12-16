@@ -320,6 +320,10 @@ orgs.newOrg('iot.kura', 'eclipse-kura') {
           "call-workflow-in-public-repo / Validate PR title",
           "continuous-integration/jenkins/pr-merge",
         ]),
+        customRuleset('release-*', [
+          "call-workflow-in-public-repo / Validate PR title",
+          "continuous-integration/jenkins/pr-merge",
+        ]),
       ],
       workflows+: {
         enabled: true,
@@ -335,6 +339,9 @@ orgs.newOrg('iot.kura', 'eclipse-kura') {
       web_commit_signoff_required: false,
       rulesets: [
         customRuleset('develop', [
+          "call-workflow-in-public-repo / Validate PR title",
+        ]),
+        customRuleset('release-*', [
           "call-workflow-in-public-repo / Validate PR title",
         ]),
       ],
